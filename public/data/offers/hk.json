@@ -18,7 +18,7 @@
     "originalText": "",
     "sourceUrl": "https://www.citibank.com.hk/english/credit-cards/",
     "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.580Z",
+    "lastCheckedAt": "2026-12-08T19:12:01.589Z",
     "score": 63,
     "scoreBreakdown": {
       "effectiveRate": 0,
@@ -48,7 +48,7 @@
     "originalText": "FeaturesMox+Mox Credit CardMox InvestMox InsureSmart BankingSmart BorrowingInstant LoanSmart SavingSmart SpendingMox FXMox at a glance",
     "sourceUrl": "https://mox.com/promotions/",
     "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
+    "lastCheckedAt": "2026-12-08T19:12:01.590Z",
     "score": 43,
     "scoreBreakdown": {
       "effectiveRate": 0,
@@ -78,7 +78,7 @@
     "originalText": "Mox Credit Card",
     "sourceUrl": "https://mox.com/features/mox-credit/",
     "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
+    "lastCheckedAt": "2026-12-08T19:12:01.590Z",
     "score": 43,
     "scoreBreakdown": {
       "effectiveRate": 0,
@@ -108,7 +108,7 @@
     "originalText": "Promotions",
     "sourceUrl": "https://mox.com/promotions/",
     "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
+    "lastCheckedAt": "2026-12-08T19:12:01.590Z",
     "score": 43,
     "scoreBreakdown": {
       "effectiveRate": 0,
@@ -138,7 +138,7 @@
     "originalText": "Mox Credit",
     "sourceUrl": "https://mox.com/promotions/?category=mox-credit",
     "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
+    "lastCheckedAt": "2026-12-08T19:12:01.590Z",
     "score": 43,
     "scoreBreakdown": {
       "effectiveRate": 0,
@@ -168,7 +168,7 @@
     "originalText": "Welcome Offer",
     "sourceUrl": "https://mox.com/promotions/?category=welcome-offer",
     "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
+    "lastCheckedAt": "2026-12-08T19:12:01.590Z",
     "score": 43,
     "scoreBreakdown": {
       "effectiveRate": 0,
@@ -198,7 +198,7 @@
     "originalText": "Asia Miles",
     "sourceUrl": "https://mox.com/promotions/?category=asia-miles",
     "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
+    "lastCheckedAt": "2026-12-08T19:12:01.590Z",
     "score": 43,
     "scoreBreakdown": {
       "effectiveRate": 0,
@@ -212,53 +212,23 @@
     }
   },
   {
-    "id": "hk-mox-bank-迎新优惠-最高约-hk-2-500-000",
+    "id": "hk-mox-bank-asia-miles-里程优惠-最高约-hk-4",
     "region": "HK",
     "issuer": "Mox Bank",
     "cardNames": [
       "Mox Credit"
     ],
-    "title": "迎新优惠，最高约 HK$2,500,000",
-    "category": "welcome",
-    "discountType": "other",
-    "valueText": "迎新优惠，最高约 HK$2,500,000",
-    "currency": "HKD",
-    "requiresRegistration": false,
-    "termsSummary": "迎新优惠，最高约 HK$2,500,000，具体资格、名额和日期以 Mox 公开条款为准。",
-    "originalText": "Welcome OfferCelebrate 6 years with Mox! Scratch & win your share of HKD2,500,000 in cash rewards and prizes! 🥳",
-    "sourceUrl": "https://mox.com/promotions/mox-6th-anniversary-scratch-card-campaign/",
-    "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
-    "score": 43,
-    "scoreBreakdown": {
-      "effectiveRate": 0,
-      "maxSavings": 0,
-      "audienceBreadth": 14,
-      "convenience": 10,
-      "urgency": 4,
-      "certainty": 10,
-      "sourceReliability": 5,
-      "riskPenalty": 0
-    }
-  },
-  {
-    "id": "hk-mox-bank-迎新优惠-最高约-hk-6-000",
-    "region": "HK",
-    "issuer": "Mox Bank",
-    "cardNames": [
-      "Mox Credit"
-    ],
-    "title": "迎新优惠，最高约 HK$6,000",
-    "category": "welcome",
+    "title": "Asia Miles 里程优惠，最高约 HK$4",
+    "category": "travel",
     "discountType": "miles",
-    "valueText": "迎新优惠，最高约 HK$6,000",
+    "valueText": "Asia Miles 里程优惠，最高约 HK$4",
     "currency": "HKD",
     "requiresRegistration": false,
-    "termsSummary": "迎新优惠，最高约 HK$6,000，具体资格、名额和日期以 Mox 公开条款为准。",
-    "originalText": "Mox has turned 6, and we're making this milestone one to remember🎉 — with a massive prize giveaway spread across 6 exciting weeks! New customers who successfully open a Mox Account between 9 November and 20 December 2026 will receive an EXTRA digital scratch card on top of their welcome offers¹‧². Scratch your way to cash rewards up to HKD6,000, plus a fresh line-up of exclusive weekly prizes — from the latest smartphones and laptops to must-have gadgets, stylish suitcases and more. Don't miss out!",
-    "sourceUrl": "https://mox.com/promotions/mox-6th-anniversary-scratch-card-campaign/",
+    "termsSummary": "Asia Miles 里程优惠，最高约 HK$4，具体资格、名额和日期以 Mox 公开条款为准。",
+    "originalText": "InsureSnowball your miles with Travel Pick & Go❄️Earn 3 Asia Miles for every HKD4 premium",
+    "sourceUrl": "https://mox.com/promotions/travel-insurance-asia-miles-offer-winter/",
     "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
+    "lastCheckedAt": "2026-12-08T19:12:01.590Z",
     "score": 43,
     "scoreBreakdown": {
       "effectiveRate": 0,
@@ -272,83 +242,23 @@
     }
   },
   {
-    "id": "hk-mox-bank-迎新优惠",
+    "id": "hk-mox-bank-信用卡优惠",
     "region": "HK",
     "issuer": "Mox Bank",
     "cardNames": [
       "Mox Credit"
     ],
-    "title": "迎新优惠",
-    "category": "welcome",
-    "discountType": "other",
-    "valueText": "迎新优惠",
-    "currency": "HKD",
-    "requiresRegistration": false,
-    "termsSummary": "迎新优惠，具体资格、名额和日期以 Mox 公开条款为准。",
-    "originalText": "Mox 6th anniversary welcome scratch promotion terms and conditions",
-    "sourceUrl": "https://mox.com/static/202611_Mox_6th_Anniversary_Scratch_Card_Campaign_TnCs.pdf",
-    "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
-    "score": 43,
-    "scoreBreakdown": {
-      "effectiveRate": 0,
-      "maxSavings": 0,
-      "audienceBreadth": 14,
-      "convenience": 10,
-      "urgency": 4,
-      "certainty": 10,
-      "sourceReliability": 5,
-      "riskPenalty": 0
-    }
-  },
-  {
-    "id": "hk-mox-bank-迎新优惠",
-    "region": "HK",
-    "issuer": "Mox Bank",
-    "cardNames": [
-      "Mox Credit"
-    ],
-    "title": "迎新优惠",
-    "category": "welcome",
-    "discountType": "other",
-    "valueText": "迎新优惠",
-    "currency": "HKD",
-    "requiresRegistration": false,
-    "termsSummary": "迎新优惠，具体资格、名额和日期以 Mox 公开条款为准。",
-    "originalText": "Welcome OfferTeam up with your favourite content creator. Win bigger together.",
-    "sourceUrl": "https://mox.com/promotions/explore/mgm-6-anniversary-team-up-reward/",
-    "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
-    "score": 43,
-    "scoreBreakdown": {
-      "effectiveRate": 0,
-      "maxSavings": 0,
-      "audienceBreadth": 14,
-      "convenience": 10,
-      "urgency": 4,
-      "certainty": 10,
-      "sourceReliability": 5,
-      "riskPenalty": 0
-    }
-  },
-  {
-    "id": "hk-mox-bank-开卡奖励优惠",
-    "region": "HK",
-    "issuer": "Mox Bank",
-    "cardNames": [
-      "Mox Credit"
-    ],
-    "title": "开卡奖励优惠",
+    "title": "信用卡优惠",
     "category": "shopping",
     "discountType": "other",
-    "valueText": "开卡奖励优惠",
+    "valueText": "信用卡优惠",
     "currency": "HKD",
     "requiresRegistration": false,
-    "termsSummary": "开卡奖励优惠，具体资格、名额和日期以 Mox 公开条款为准。",
-    "originalText": "Mox 6th Anniversary Team Referral Bonus Promotion",
-    "sourceUrl": "https://mox.com/static/Mox_6th_Anniversary_Team_Referral_Bonus_Promotion_TnCs.pdf",
+    "termsSummary": "信用卡优惠，具体资格、名额和日期以 Mox 公开条款为准。",
+    "originalText": "Promotion period from now to 31 December 2026.",
+    "sourceUrl": "https://mox.com/promotions/travel-insurance-asia-miles-offer-winter/",
     "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
+    "lastCheckedAt": "2026-12-08T19:12:01.590Z",
     "score": 43,
     "scoreBreakdown": {
       "effectiveRate": 0,
@@ -362,23 +272,23 @@
     }
   },
   {
-    "id": "hk-mox-bank-mox-credit-信用卡信用卡优惠-最高约-hk-1-000",
+    "id": "hk-mox-bank-asia-miles-里程优惠",
     "region": "HK",
     "issuer": "Mox Bank",
     "cardNames": [
       "Mox Credit"
     ],
-    "title": "Mox Credit 信用卡信用卡优惠，最高约 HK$1,000",
-    "category": "shopping",
-    "discountType": "other",
-    "valueText": "Mox Credit 信用卡信用卡优惠，最高约 HK$1,000",
+    "title": "Asia Miles 里程优惠",
+    "category": "travel",
+    "discountType": "miles",
+    "valueText": "Asia Miles 里程优惠",
     "currency": "HKD",
     "requiresRegistration": false,
-    "termsSummary": "Mox Credit 信用卡信用卡优惠，最高约 HK$1,000，具体资格、名额和日期以 Mox 公开条款为准。",
-    "originalText": "BorrowingMake room for more than just tax. Earn up to HKD1,000 in return💰Plan ahead and pay your 2 tax payments in one go, and split it to earn up to HKD1,000 in cash rewards – simply pay your tax bills with Mox Credit Card, split the payments with Split Purchase over 12 months or above, and you’re all set! Enjoy greater flexibility with your money and more room for your plans ahead.Promotion terms and conditions apply.Learn more",
-    "sourceUrl": "https://mox.com/promotions/pay-and-split-tax-earn-hkd1000/",
+    "termsSummary": "Asia Miles 里程优惠，具体资格、名额和日期以 Mox 公开条款为准。",
+    "originalText": "Travel Pick & Go 2-for-1 Asia Miles reward August 2026 to December 2026 promotion Terms and Conditions",
+    "sourceUrl": "https://mox.com/static/202608_TravelInsuranceAsiaMiles2to1Promotion.pdf",
     "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
+    "lastCheckedAt": "2026-12-08T19:12:01.590Z",
     "score": 43,
     "scoreBreakdown": {
       "effectiveRate": 0,
@@ -392,24 +302,24 @@
     }
   },
   {
-    "id": "hk-mox-bank-现金回赠优惠-最高约-hk-10-888",
+    "id": "hk-mox-bank-asia-miles-里程优惠",
     "region": "HK",
     "issuer": "Mox Bank",
     "cardNames": [
       "Mox Credit"
     ],
-    "title": "现金回赠优惠，最高约 HK$10,888",
-    "category": "shopping",
-    "discountType": "other",
-    "valueText": "现金回赠优惠，最高约 HK$10,888",
+    "title": "Asia Miles 里程优惠",
+    "category": "travel",
+    "discountType": "miles",
+    "valueText": "Asia Miles 里程优惠",
     "currency": "HKD",
     "requiresRegistration": false,
-    "termsSummary": "现金回赠优惠，最高约 HK$10,888，具体资格、名额和日期以 Mox 公开条款为准。",
-    "originalText": "BorrowingDouble rewards this tax season — borrow more, save more! Lock in rates as low as 1.08% APRWith Tax Season Instant Loan, enjoy APR as low as 1.08%^. Once approved, the cash goes straight to your account, ready when you need it. On top of that, you'll earn a 3-month Interest Cash Rebate¹ with no cap — the more you borrow, the more you save! And during the promotion period, earn up to HKD10,888 in cash rewards² – an extra cash boost right when your tax bill is due.Terms and Conditions applyLearn more",
-    "sourceUrl": "https://mox.com/promotions/instant-loan/",
+    "termsSummary": "Asia Miles 里程优惠，具体资格、名额和日期以 Mox 公开条款为准。",
+    "originalText": "and Travel Pick & Go X’mas Asia Miles reward December 2026 promotion Terms and Conditions",
+    "sourceUrl": "https://mox.com/static/261207_TravelInsuranceXmasDecemberPromotion.pdf",
     "sourceReliability": "official",
-    "lastCheckedAt": "2026-12-08T02:41:42.581Z",
-    "score": 36,
+    "lastCheckedAt": "2026-12-08T19:12:01.590Z",
+    "score": 43,
     "scoreBreakdown": {
       "effectiveRate": 0,
       "maxSavings": 0,
@@ -418,7 +328,37 @@
       "urgency": 4,
       "certainty": 10,
       "sourceReliability": 5,
-      "riskPenalty": -7
+      "riskPenalty": 0
+    }
+  },
+  {
+    "id": "hk-mox-bank-asia-miles-里程优惠-最高约-hk-1",
+    "region": "HK",
+    "issuer": "Mox Bank",
+    "cardNames": [
+      "Mox Credit"
+    ],
+    "title": "Asia Miles 里程优惠，最高约 HK$1",
+    "category": "travel",
+    "discountType": "miles",
+    "valueText": "Asia Miles 里程优惠，最高约 HK$1",
+    "currency": "HKD",
+    "requiresRegistration": false,
+    "termsSummary": "Asia Miles 里程优惠，最高约 HK$1，具体资格、名额和日期以 Mox 公开条款为准。",
+    "originalText": "InsureExclusive for YOU as a Mox Insure customer🩵Enjoy the exclusive HKD 1:1 Asia Miles offer",
+    "sourceUrl": "https://mox.com/promotions/travel-insurance-asia-miles-loyal-customers/",
+    "sourceReliability": "official",
+    "lastCheckedAt": "2026-12-08T19:12:01.590Z",
+    "score": 43,
+    "scoreBreakdown": {
+      "effectiveRate": 0,
+      "maxSavings": 0,
+      "audienceBreadth": 14,
+      "convenience": 10,
+      "urgency": 4,
+      "certainty": 10,
+      "sourceReliability": 5,
+      "riskPenalty": 0
     }
   }
 ]
