@@ -12,10 +12,10 @@
       "currency": "USD"
     },
     "welcomeOffer": {
-      "headline": "Capital One 公开开卡奖励：估算价值约 US$1,000，需满足约 US$0.01 消费门槛",
-      "estimatedValue": 1000,
+      "headline": "Capital One 公开开卡奖励：估算价值约 US$750，需满足约 US$4,000 消费门槛",
+      "estimatedValue": 750,
       "currency": "USD",
-      "spendRequirement": 0.01,
+      "spendRequirement": 4000,
       "spendPeriodDays": 90
     },
     "rewards": [
@@ -37,14 +37,14 @@
       "机场贵宾室权益"
     ],
     "eligibility": "以 Capital One 审批结果和公开活动条款为准",
-    "imageUrl": "https://ecm.capitalone.com/WCM/card/products/venturex-cg-static-card-1000x630-2.png",
-    "imageAlt": "Capital One Venture X credit card art",
+    "imageUrl": "https://ecm.capitalone.com/WCM/card/products/venture-x-card-art/mobile.png",
+    "imageAlt": "Venture X Rewards",
     "imageSourceUrl": "https://www.capitalone.com/credit-cards/venture-x/",
     "applyUrl": "https://www.capitalone.com/credit-cards/venture-x/",
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/venture-x/"
     ],
-    "lastCheckedAt": "2026-12-17T13:53:51.477Z",
+    "lastCheckedAt": "2026-12-17T22:37:50.477Z",
     "score": 94,
     "scoreBreakdown": {
       "welcomeOffer": 25,
@@ -100,7 +100,7 @@
     "sourceUrls": [
       "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred"
     ],
-    "lastCheckedAt": "2026-12-17T13:53:51.477Z",
+    "lastCheckedAt": "2026-12-17T22:37:50.477Z",
     "score": 86,
     "scoreBreakdown": {
       "welcomeOffer": 25,
